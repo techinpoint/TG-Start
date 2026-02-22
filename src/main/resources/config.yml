@@ -1,0 +1,31 @@
+# TGStart Configuration File
+# Grace Mode System Configuration
+
+# Grace time in seconds (default: 600 = 10 minutes)
+grace-time: 600
+
+# BossBar Settings
+bossbar:
+  # Enable or disable the BossBar
+  enabled: true
+
+  # BossBar title (supports color codes with &)
+  title: "&6Grace Mode Active"
+
+  # BossBar color
+  # Options: PINK, BLUE, RED, GREEN, YELLOW, PURPLE, WHITE
+  color: YELLOW
+
+  # BossBar style
+  # Options: SOLID, SEGMENTED_6, SEGMENTED_10, SEGMENTED_12, SEGMENTED_20
+  style: SOLID
+
+# Reminder time in seconds (when to show mid-time reminder)
+# Set to 0 to disable
+# Example: 180 = 3 minutes before end
+reminder-time: 180
+
+# Countdown Settings
+countdown:
+  # Enable last 5 seconds countdown
+  enabled: true

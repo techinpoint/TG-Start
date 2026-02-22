@@ -1,0 +1,27 @@
+# TGStart Messages Configuration
+# All messages support color codes with &
+# Color codes: &0-&9, &a-&f for colors, &l for bold, &n for underline, &o for italic
+
+# Plugin prefix (added before all chat messages)
+prefix: "&8[&6TGStart&8] &7"
+
+# Grace Mode Start Messages
+start-message: "&aGrace Mode has started! PvP is disabled for safety."
+start-title: "&6&lGRACE MODE"
+start-subtitle: "&7PvP is disabled"
+
+# Grace Mode End Messages
+end-message: "&cGrace Mode has ended! PvP is now enabled."
+end-title: "&c&lPVP ENABLED"
+end-subtitle: "&7Grace Mode has ended"
+
+# Mid-Time Reminder
+reminder-title: "&e&l{time} LEFT"
+reminder-subtitle: "&7Until Grace Mode ends"
+
+# Countdown Messages (last 5 seconds)
+countdown-title: "&c&l{seconds}"
+countdown-subtitle: "&7Grace Mode ending..."
+
+# PvP Blocked Message
+pvp-blocked: "&cPvP is disabled during Grace Mode!"
